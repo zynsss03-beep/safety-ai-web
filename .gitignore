@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+.env.local
+__pycache__/
+*.pyc
+backend/data/
+backend/.test_data/
+.venv/
+frontend/public/demo/py/
+frontend/out/
